@@ -5,7 +5,7 @@
 **Семестр:** 3 курс, 5 семестр
 **Группа:** ПИН-Б-О-24-2
 **Дисциплина:** Системы контроля версий
-**Студент:** Пахомов Давид Вадимович
+**Студент:** Погорелов Ярослав Андреевич 
 
 ### **Структура готового проекта**
 ```
@@ -18,9 +18,7 @@
 └── scripts/
     └── setup-debian.sh      # Скрипт установки и настройки (Debian)
 ```
-### **Ссылка на репозиторий GitLab**
-```
-https://gitlab.com/pahomov-david/hello-git
+
 ```
 
 ### **1. ЦЕЛЬ РАБОТЫ**
@@ -60,8 +58,8 @@ git --version
 
 #### **3.2. Настройка пользователя**
 ```
-git config --global user.name "Pahomov David"
-git config --global user.email "pahomov@example.com"
+git config --global user.name "Pogorelov Yaroslav"
+git config --global user.email "pogorelov@example.com"
 git config --global core.editor nano
 git config --global color.ui auto
 git config --list
@@ -69,7 +67,7 @@ git config --list
 
 #### **3.3. Генерация SSH-ключа**
 ```
-ssh-keygen -t ed25519 -C "pahomov@example.com" -f ~/.ssh/id_ed25519 -N ""
+ssh-keygen -t ed25519 -C "pogorelov@example.com" -f ~/.ssh/id_ed25519 -N ""
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/id_ed25519
 cat ~/.ssh/id_ed25519.pub
@@ -79,7 +77,7 @@ cat ~/.ssh/id_ed25519.pub
 #### **3.4. Проверка связи с GitLab**
 ```
 ssh -T git@gitlab.com
-# Welcome to GitLab, @pahomov-david!
+# Welcome to GitLab, @pogorelov-yaroslav!
 ```
 
 #### **3.5. Первый репозиторий и коммит**
@@ -98,7 +96,7 @@ c27f298 feat: add README.md with project description
 
 #### **3.6. Привязка удалённого репозитория и push**
 ```
-git remote add origin git@gitlab.com:pahomov-david/hello-git.git
+git remote add origin git@gitlab.com:pogorelov-yaroslav/hello-git.git
 git remote -v
 git push -u origin main
 ```
@@ -149,14 +147,14 @@ git push
 ### **6. ИСПОЛЬЗУЕМЫЕ КОМАНДЫ**
 ```
 sudo apt update && sudo apt install git -y
-git config --global user.name "Pahomov David"
-git config --global user.email "pahomov@example.com"
-ssh-keygen -t ed25519 -C "pahomov@example.com"
+git config --global user.name "Pogorelov yaroslav"
+git config --global user.email "pogorelov@example.com"
+ssh-keygen -t ed25519 -C "pogorelov@example.com"
 eval "$(ssh-agent -s)" && ssh-add ~/.ssh/id_ed25519
 ssh -T git@gitlab.com
 git init -b main
 git add README.md && git commit -m "feat: add README.md with project description"
-git remote add origin git@gitlab.com:pahomov-david/hello-git.git
+git remote add origin git@gitlab.com:pogorelov-yaroslav/hello-git.git
 git push -u origin main
 git log --oneline
 ```
