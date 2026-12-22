@@ -5,7 +5,7 @@
 **Семестр:** 3 курс, 5 семестр
 **Группа:** ПИН-Б-О-24-2
 **Дисциплина:** Системы контроля версий
-**Студент:** Пахомов Давид Вадимович
+**Студент:** Погорелов Ярослав Андреевич 
 
 ### **Структура готового проекта**
 ```
@@ -23,7 +23,7 @@
 ```
 ### **Ссылка на репозиторий GitLab**
 ```
-https://gitlab.com/pahomov-david/collab-project
+https://gitlab.com/pogorelov-yaroslav/collab-project
 ```
 
 ### **1. ЦЕЛЬ РАБОТЫ**
@@ -51,7 +51,7 @@ git commit -m "docs: add CONTRIBUTORS.md"
 
 #### **3.2. Fork + upstream**
 ```
-git clone git@gitlab.com:pahomov-david/collab-project.git
+git clone git@gitlab.com:pogorelov-yaroslav/collab-project.git
 git remote add upstream git@gitlab.com:original-owner/collab-project.git
 git remote -v
 git checkout -b feature/add_contributor
